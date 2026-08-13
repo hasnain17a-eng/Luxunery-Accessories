@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #121414;
+    color: #e2e2e2;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, .font-serif, .font-headline {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+.font-headline {
+  font-family: 'Playfair Display', serif;
+}
+
+.glass-panel {
+  background: rgba(26, 28, 28, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.product-card {
+  background-color: #0D0D0D;
+  border: 1px solid #1A1A1A;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  border-color: #d4af37;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.12);
+}
+
+.ambient-glow {
+  box-shadow: 0 0 40px rgba(212, 175, 55, 0.08);
+}
+
+.gold-border-focus:focus-within {
+  border-color: #D4AF37;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #121414;
+}
+::-webkit-scrollbar-thumb {
+  background: #333535;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4d4635;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+  70% { transform: scale(1); box-shadow: 0 0 0 20px rgba(212, 175, 55, 0); }
+  100% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+.success-pulse {
+  animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}

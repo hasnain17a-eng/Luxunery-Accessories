@@ -1,0 +1,6 @@
+{
+  "name": "Luxunery Accessories",
+  "description": "An opulent luxury eCommerce application featuring curated timepieces, customizer, community hub, bespoke services, VIP concierge, and boutique checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
